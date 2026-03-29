@@ -1,0 +1,78 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #eef2f7, #dfe9f3);
+    }
+    
+    /* メニュー */
+    #menu {
+    display: flex;
+    justify-content: space-around;
+    padding: 15px;
+    background: rgba(255,255,255,0.8);
+    backdrop-filter: blur(10px);
+    position: sticky;
+    top: 0;
+    }
+    
+    /* ボタン */
+    button {
+    border: none;
+    padding: 10px 15px;
+    border-radius: 20px;
+    background: #4f8cff;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+    }
+    
+    button:hover {
+    background: #3a6fd8;
+    transform: scale(1.05);
+    }
+    
+    /* カード */
+    .card {
+    background: white;
+    margin: 20px;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+    animation: fadeIn 0.5s ease;
+    }
+    
+    /* 入力 */
+    input {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border-radius: 10px;
+    border: 1px solid #ddd;
+    }
+    
+    /* アニメーション */
+    @keyframes fadeIn {
+    from {
+    opacity: 0;
+    transform: translateY(10px);
+    }
+    to {
+    opacity: 1;
+    transform: translateY(0);
+    }
+    }
+    #message {
+        font-size: 28px;
+        font-weight: bold;
+        color: #200202;
+        
+        text-shadow:
+        1px 1px 0 #ccc,
+        2px 2px 0 #bbb,
+        3px 3px 0 #aaa,
+        4px 4px 0 #999,
+        5px 5px 10px rgba(0,0,0,0.3);
+        
+        letter-spacing: 1px;
+        }
